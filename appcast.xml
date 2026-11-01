@@ -36,6 +36,25 @@
     -->
 
     <item>
+      <title>1.1.0</title>
+      <pubDate>Sun, 01 Nov 2026 22:57:14 +0900</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Airothy for Mac 1.1.0. Use your iPhone as a wireless trackpad and keyboard for your Mac.</p>
+        <p>What's new:</p>
+        <ul>
+          <li>Airothy for Mac now opens automatically when you log in, so your iPhone can find your Mac right after a restart. You can turn this off in Settings, under Startup.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/easterve/airothy-releases/releases/download/v1.1.0/Airothy-for-Mac-1.1.0.dmg"
+        sparkle:edSignature="5ye1shxFLOWdoja7mOB4VLxa7miErBdSXAkyxVFNq3300SX8lpGdezRVCEi5pXZRet0OX0C7B9y32YgihYAeCw==" length="34239308"
+        type="application/octet-stream" />
+    </item>
+
+    <item>
       <title>1.0.0</title>
       <pubDate>Sat, 05 Sep 2026 18:22:05 +0900</pubDate>
       <sparkle:version>6</sparkle:version>
