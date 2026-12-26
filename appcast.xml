@@ -36,6 +36,28 @@
     -->
 
     <item>
+      <title>1.1.1</title>
+      <pubDate>Sun, 27 Dec 2026 02:56:17 +0900</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Airothy for Mac 1.1.1. Use your iPhone or iPad as a wireless trackpad and keyboard for your Mac.</p>
+        <p>What's new:</p>
+        <ul>
+          <li>Shows a live Accessibility warning banner with an Open System Settings button whenever macOS denies Accessibility access.</li>
+          <li>Two-finger Back and Forward swipe direction now follows the Mac app's Natural scrolling toggle.</li>
+          <li>Starting pairing mode from the menu bar opens the pairing window right away, and pairing mode clears its Bonjour flag on time after 120 seconds.</li>
+          <li>Added app-specific Local Network descriptions for macOS 15 and later.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/easterve/airothy-releases/releases/download/v1.1.1/Airothy-for-Mac-1.1.1.dmg"
+        sparkle:edSignature="qMJHwjAtQUy5jEnGjiOK15IO3qWaz4kimxGdEhIYaLCwYOLGjCUnezeC1aLJXgZe3mg9tFb2f8vEa5jojDt2Dg==" length="34263001"
+        type="application/octet-stream" />
+    </item>
+
+    <item>
       <title>1.1.0</title>
       <pubDate>Sun, 01 Nov 2026 22:57:14 +0900</pubDate>
       <sparkle:version>7</sparkle:version>
